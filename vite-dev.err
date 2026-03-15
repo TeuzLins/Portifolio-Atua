@@ -1,0 +1,357 @@
+[2m01:12:59[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/data.ts (resolved id: C:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts) in C:/Users/extre/OneDrive/Desktop/portifolio/src/App.tsx. Does the file exist?
+[2m01:12:59[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/data.ts (resolved id: C:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts) in C:/Users/extre/OneDrive/Desktop/portifolio/src/App.tsx. Does the file exist?
+[2m01:13:53[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+[2m01:13:53[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+[2m01:13:53[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+[39m
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+      at transformWithOxc (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3719:19)
+      at TransformPluginContext.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3795:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:29998:51)
+      at async loadAndTransform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24133:26)
+      at async viteTransformMiddleware (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24941:20)
+[2m01:13:58[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/github.ts (resolved id: C:/Users/extre/OneDrive/Desktop/portifolio/src/github.ts) in C:/Users/extre/OneDrive/Desktop/portifolio/src/App.tsx. Does the file exist?
+[2m01:13:58[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+[2m01:13:58[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+[39m
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+      at transformWithOxc (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3719:19)
+      at TransformPluginContext.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3795:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:29998:51)
+      at async loadAndTransform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24133:26)
+      at async viteTransformMiddleware (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24941:20)
+[2m01:14:39[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+[2m01:14:39[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+[2m01:14:39[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+[39m
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+      at transformWithOxc (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3719:19)
+      at TransformPluginContext.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3795:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:29998:51)
+      at async loadAndTransform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24133:26)
+      at async viteTransformMiddleware (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24941:20)
+[2m01:14:56[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/components/Hero3D.tsx (resolved id: C:/Users/extre/OneDrive/Desktop/portifolio/src/components/Hero3D.tsx) in C:/Users/extre/OneDrive/Desktop/portifolio/src/App.tsx. Does the file exist?
+[2m01:14:56[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+[2m01:14:56[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+[39m
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+      at transformWithOxc (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3719:19)
+      at TransformPluginContext.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3795:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:29998:51)
+      at async loadAndTransform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24133:26)
+      at async viteTransformMiddleware (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24941:20)
+[2m01:15:13[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+[2m01:15:13[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+[39m
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+      at transformWithOxc (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3719:19)
+      at TransformPluginContext.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3795:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:29998:51)
+      at async loadAndTransform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24133:26)
+      at async viteTransformMiddleware (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24941:20)
+[2m01:15:20[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/components/GitHubRepoCard.tsx (resolved id: C:/Users/extre/OneDrive/Desktop/portifolio/src/components/GitHubRepoCard.tsx) in C:/Users/extre/OneDrive/Desktop/portifolio/src/App.tsx. Does the file exist?
+[2m01:15:20[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+[2m01:15:20[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+[39m
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+      at transformWithOxc (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3719:19)
+      at TransformPluginContext.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3795:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:29998:51)
+      at async loadAndTransform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24133:26)
+      at async viteTransformMiddleware (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24941:20)
+[2m01:15:42[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+[2m01:15:42[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+[39m
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+      at transformWithOxc (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3719:19)
+      at TransformPluginContext.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3795:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:29998:51)
+      at async loadAndTransform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24133:26)
+      at async viteTransformMiddleware (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24941:20)
+[2m01:16:03[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/App.tsx (resolved id: C:/Users/extre/OneDrive/Desktop/portifolio/src/App.tsx) in C:/Users/extre/OneDrive/Desktop/portifolio/src/main.tsx. Does the file exist?
+[2m01:17:33[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+[2m01:17:34[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+[39m
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+      at transformWithOxc (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3719:19)
+      at TransformPluginContext.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3795:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:29998:51)
+      at async loadAndTransform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24133:26)
+      at async viteTransformMiddleware (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24941:20)
+[2m01:17:42[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/styles.css (resolved id: C:/Users/extre/OneDrive/Desktop/portifolio/src/styles.css) in C:/Users/extre/OneDrive/Desktop/portifolio/src/main.tsx. Does the file exist?
+[2m01:19:04[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Expected `,` or `}` but found `-`
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/data.ts:358:7 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m315 │[0m [38;5;249me[0m[38;5;249mx[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mu[0m[38;5;249mb[0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249mp[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249md[0m[38;5;249m<[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249m,[0m[38;5;249m [0m[38;5;249mR[0m[38;5;249me[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249m>[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m{
+ [38;5;240m    │[0m                                                                            ┬  
+ [38;5;240m    │[0m                                                                            ╰── Opened here
+ [38;5;240m    │[0m 
+ [38;5;246m358 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249mP[0m[38;5;249mI[0m[38;5;249mM[0m[38;5;249m4[0m-[38;5;249mH[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mF[0m[38;5;249mr[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249mi[0m[38;5;249mM[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m    │[0m       ┬  
+ [38;5;240m    │[0m       ╰── `,` or `}` expected
+[38;5;246m─────╯[0m
+[39m
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/extre/OneDrive/Desktop/portifolio/src/data.ts[39m
+      at transformWithOxc (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3719:19)
+      at TransformPluginContext.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:3795:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:29998:51)
+      at async loadAndTransform (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24133:26)
+      at async viteTransformMiddleware (file:///C:/Users/extre/OneDrive/Desktop/portifolio/node_modules/vite/dist/node/chunks/node.js:24941:20)
+[2m02:03:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/github.ts (resolved id: C:/Users/extre/OneDrive/Desktop/portifolio/src/github.ts) in C:/Users/extre/OneDrive/Desktop/portifolio/src/App.tsx. Does the file exist?
